@@ -1,107 +1,122 @@
-<!--
- - SPDX-FileCopyrightText: 2016-2024 Nextcloud GmbH and Nextcloud contributors
- - SPDX-FileCopyrightText: 2013-2016 ownCloud, Inc.
- - SPDX-License-Identifier: AGPL-3.0-or-later
--->
-# Nextcloud Server ☁
-[![REUSE status](https://api.reuse.software/badge/github.com/nextcloud/server)](https://api.reuse.software/info/github.com/nextcloud/server)
-[![codecov](https://codecov.io/gh/nextcloud/server/branch/master/graph/badge.svg)](https://codecov.io/gh/nextcloud/server)
-[![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/209/badge)](https://bestpractices.coreinfrastructure.org/projects/209)
-[![Design](https://contribute.design/api/shield/nextcloud/server)](https://contribute.design/nextcloud/server)
+# Möykky Files
 
-**A safe home for all your data.**
+Your files. Your storage. Your infrastructure.
 
-![](https://raw.githubusercontent.com/nextcloud/screenshots/master/nextcloud-hub-25-files.png)
+Möykky Files is the file management and synchronisation experience of the Möykky ecosystem.
 
-## Why is this so awesome? 🤩
+This project builds on the file management capabilities of Nextcloud, adapted to become the unified file experience for Möykky.
 
-* 📁 **Access your Data** You can store your files, contacts, calendars, and more on a server of your choosing.
-* 🔄 **Sync your Data** You keep your files, contacts, calendars, and more synchronized amongst your devices.
-* 🙌 **Share your Data** …by giving others access to the stuff you want them to see or to collaborate with.
-* 🚀 **Expandable with hundreds of Apps** ...like [Calendar](https://github.com/nextcloud/calendar), [Contacts](https://github.com/nextcloud/contacts), [Mail](https://github.com/nextcloud/mail), [Video Chat](https://github.com/nextcloud/spreed) and all those you can discover in our [App Store](https://apps.nextcloud.com)
-* 🔒 **Security** with our encryption mechanisms, [HackerOne bounty program](https://hackerone.com/nextcloud) and two-factor authentication.
+Möykky Files connects users to their own storage infrastructure, hosted on their personal Möykky computer.
 
-Do you want to learn more about how you can use Nextcloud to access, share, and protect your files, calendars, contacts, communication & more at home and in your organization? [**Learn about all our Features**](https://nextcloud.com/athome/).
+## Project vision
 
-## Get your Nextcloud 🚚
+Möykky is an Always-On Computer that combines personal computing with continuously running digital services.
 
-- ☑️ [**Simply sign up**](https://nextcloud.com/signup/) at one of our providers either through our website or through the apps directly.
-- 🖥 [**Install** a server by yourself](https://nextcloud.com/install/#instructions-server) on your hardware or by using one of our ready-to-use **appliances**
-- 📦 Buy one of the [awesome **devices** coming with a preinstalled Nextcloud](https://nextcloud.com/devices/)
-- 🏢 Find a [service **provider**](https://nextcloud.com/providers/) who hosts Nextcloud for you or your company
+Möykky Files provides a central place to store, organise, access and synchronise personal and professional files.
 
-Enterprise? Public Sector or Education user? You may want to have a look into [**Nextcloud Enterprise**](https://nextcloud.com/enterprise/) provided by Nextcloud GmbH.
+Files remain on the customer's own infrastructure, with access available across supported devices.
 
-## Get in touch 💬
+One computer. One file environment. Your own storage.
 
-* [📋 Forum](https://help.nextcloud.com)
-* [🦋 Bluesky](https://bsky.app/profile/nextcloud.bsky.social)
-* [👥 Facebook](https://www.facebook.com/nextclouders)
-* [🐘 Mastodon](https://mastodon.xyz/@nextcloud)
+## Purpose
 
-You can also [get support for Nextcloud](https://nextcloud.com/support)!
+Möykky Files is designed to provide a modern and reliable file management experience across the Möykky ecosystem.
 
+The goal is to make personal cloud storage feel like a natural extension of the user's computer rather than a separate hosted service.
 
-## Join the team 👪
+## Core principles
 
-There are many ways to contribute, of which development is only one! Find out [how to get involved](https://nextcloud.com/contribute/), including as a translator, designer, tester, helping others, and much more! 😍
+- Self-hosted first – files reside on customer-controlled infrastructure.
+- Privacy – customer data remains under customer control.
+- File synchronisation – access files across supported devices.
+- One Möykky identity – consistent access throughout the ecosystem.
+- Open standards – interoperability wherever practical.
+- Upstream awareness – preserve useful Nextcloud improvements and security fixes.
+- Integrated experience – work naturally with other Möykky applications.
 
+## Planned capabilities
 
-### Development setup 👩‍💻
+- Personal and shared file storage.
+- Folder and file management.
+- Desktop file synchronisation.
+- Mobile file access.
+- File sharing and access permissions.
+- Version history.
+- Deleted file recovery.
+- File previews.
+- Search and organisation.
+- Storage usage monitoring.
+- External and removable storage integration.
+- Backup and recovery integration.
 
-1. 🚀 [Set up your local development environment](https://docs.nextcloud.com/server/latest/developer_manual/getting_started/devenv.html)
-2. 🐛 [Pick a good first issue](https://github.com/nextcloud/server/labels/good%20first%20issue)
-3. 👩‍🔧 Create a branch and make your changes. Remember to sign off your commits using `git commit -sm "Your commit message"`
-4. ⬆ Create a [pull request](https://opensource.guide/how-to-contribute/#opening-a-pull-request) and `@mention` the people from the issue to review
-5. 👍 Fix things that come up during a review
-6. 🎉 Wait for it to get merged!
+## Planned integration
 
-Third-party components are handled as git submodules which have to be initialized first. So aside from the regular git checkout invoking `git submodule update --init` or a similar command is needed, for details see Git documentation.
+Möykky Files is intended to integrate with:
 
-Several apps that are included by default in regular releases such as [First run wizard](https://github.com/nextcloud/firstrunwizard) or [Activity](https://github.com/nextcloud/activity) are missing in `master` and have to be installed manually by cloning them into the `apps` subfolder.
+- Väinö OS – native file management and system integration.
+- Möykky Mail – email attachments.
+- Möykky Calendar – document attachments and shared resources.
+- Möykky Contacts – shared files and contact-related workflows.
+- Möykky Mobile – mobile file access and synchronisation.
+- Möykky Mail Server – shared infrastructure and identity where appropriate.
 
-Otherwise, git checkouts can be handled the same as release archives, by using the `stable*` branches. Note they should never be used on production systems.
+## Development priorities
 
-#### Testing your code
+1. Establish Möykky branding and application identity.
+2. Review Nextcloud architecture, licensing and dependencies.
+3. Evaluate the server-side storage architecture.
+4. Integrate with Väinö OS identity and service management.
+5. Develop desktop file synchronisation.
+6. Integrate mobile file access.
+7. Implement reliable backup and recovery workflows.
+8. Improve the overall file management experience.
 
-We use multiple test frameworks for specific areas of the code:
-- PHPUnit for PHP unit tests
-- Behat for PHP integration tests
-- Vitest for Javascript / Typescript unit tests
-- Playwright for end-to-end tests
+## Relationship with upstream
 
-For our end-to-end tests using Playwright you can refer [to our documentation](./tests/playwright/README.md)
-on how to debug errors and to contribute new test cases.
+This project builds on Nextcloud Server and its Files functionality.
 
-### Tools we use 🛠
+Original repository:
 
-- [👀 BrowserStack](https://browserstack.com) for cross-browser testing
-- [🌊 WAVE](https://wave.webaim.org/extension/) for accessibility testing
-- [🚨 Lighthouse](https://developers.google.com/web/tools/lighthouse/) for testing performance, accessibility, and more
+https://github.com/nextcloud/server
 
-#### Helpful bots at GitHub :robot:
+Möykky aims to preserve upstream functionality, security improvements and compatibility while developing its own product identity.
 
-- Comment on a pull request with `/update-3rdparty` to update the 3rd party submodule. It will update to the last commit of the 3rd party branch named like the PR target.
+Where possible, Möykky-specific functionality will remain separate from the upstream application core.
 
-#### Ignore code style updates in git blame
+## Development status
 
-`git config blame.ignoreRevsFile .git-blame-ignore-revs`
+Early development / architecture evaluation.
 
-## Contribution guidelines 📜
+The project is currently being evaluated and adapted for the Möykky ecosystem.
 
-All contributions to this repository from June 16, 2016, and onward are considered to be
-licensed under the AGPLv3 or any later version.
+Features and integrations described in this README represent development goals and are not necessarily implemented yet.
 
-Nextcloud doesn't require a CLA (Contributor License Agreement).
-The copyright belongs to all the individual contributors. 
-Therefore we recommend that every contributor adds the following line to the [AUTHORS](AUTHORS) file if they made substantial changes to the code:
+## Licensing
 
-```
-- <your name> <your email address>
-```
+This project is based on Nextcloud Server and its associated components.
 
-Please read the [Code of Conduct](https://nextcloud.com/community/code-of-conduct/). This document offers some guidance to ensure Nextcloud participants can cooperate effectively in a positive and inspiring atmosphere and to explain how together we can strengthen and support each other.
+The applicable upstream licenses, copyright notices, third-party dependencies and licensing obligations must be preserved and reviewed before redistribution.
 
-Please review the [guidelines for contributing](.github/CONTRIBUTING.md) to this repository.
+See the repository's license files and the original Nextcloud Server project for details.
 
-More information on how to contribute: [https://nextcloud.com/contribute/](https://nextcloud.com/contribute/)
+## About Möykky
+
+Möykky is an Always-On Computer designed to give individuals and organisations ownership of their digital infrastructure.
+
+Väinö OS provides the operating system and service management.
+
+Möykky Mail Server provides self-hosted email infrastructure.
+
+Möykky Mail provides the email experience.
+
+Möykky Calendar provides the calendar experience.
+
+Möykky Contacts provides the unified address book.
+
+Möykky Files provides personal and professional file storage and synchronisation.
+
+The goal is to make owning your own digital infrastructure simple.
+
+---
+
+Part of the Möykky ecosystem.
